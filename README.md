@@ -1,2 +1,3 @@
-# ringler-code-demo
-Ringler Code Demo — built by phone with ringler-code
+# Ringler Code Demo
+
+Built by phone with [ringler-code](https://ringler.io/code). Live at https://ringler-code-demo.idelbug.com/
